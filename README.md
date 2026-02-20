@@ -18,7 +18,6 @@ A fully functional alarm clock system built with ESP32 WROOM, featuring WiFi tim
    - Connect display to GPIO25 (SDA) and GPIO26 (SCL)
    - Connect I2S audio to GPIO23, 22, 19, 18
    - Connect 4 buttons to GPIO32, 33, 27, 14
-   - See [`BUTTON_WIRING_GUIDE.md`](BUTTON_WIRING_GUIDE.md) for details
 
 2. **Software Setup**
    - Install Arduino IDE with ESP32 support
@@ -184,19 +183,5 @@ RINGING
 - [ESP32 Documentation](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/)
 - [Adafruit SSD1306 Guide](https://learn.adafruit.com/monochrome-oled-breakouts)
 - [I2S Audio Guide](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/i2s.html)
-
-## 📝 License
-
-This project is open source and available for educational and personal use.
-
-## 🤝 Contributing
-
-Feel free to fork, modify, and improve this project!
-
-## 📧 Support
-
-For issues or questions, refer to the troubleshooting section in [`SETUP_INSTRUCTIONS.md`](SETUP_INSTRUCTIONS.md).
-
----
 
 **Built with ❤️ using ESP32**
